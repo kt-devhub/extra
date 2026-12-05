@@ -1,5 +1,5 @@
 {
-    "version": "2.5.0",
+    "version": "2.6.0",
     "description": "Download videos from almost any website worldwide",
     "homepage": "https://vidbee.org/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nexmoe/VidBee/releases/download/v2.5.0/vidbee-2.5.0-setup.exe#/dl.7z",
-            "hash": "0f9cd537269482dd8a90ff8b3ddd56ffa0d71f0fcd74fed22ce1cdc326064fc7"
+            "url": "https://github.com/nexmoe/VidBee/releases/download/v2.6.0/vidbee-2.6.0-setup.exe#/dl.7z",
+            "hash": "3c4d186fe0f32d47287c52bffca9c3d554994708779c4a191c36d29b87d1df3d"
         }
     },
     "pre_install": [
