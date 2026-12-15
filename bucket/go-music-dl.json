@@ -1,5 +1,5 @@
 {
-    "version": "1.1.9",
+    "version": "1.1.10",
     "description": "Desktop GUI shell for Go Music DL with Web and TUI powered backend",
     "homepage": "https://github.com/guohuiyuan/go-music-dl",
     "license": "AGPL-3.0-only",
@@ -17,8 +17,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-rust-windows-amd64.zip",
-            "hash": "e17917e57b97c1bfb21804b5850777e6ebdc05ea2ce9c36b264e9c23840cdd96"
+            "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-windows-amd64.zip",
+            "hash": "cd9b261fd3882569e944500e01de997e8df76083b485793d44c42860585a9393"
         }
     },
     "pre_install": [
